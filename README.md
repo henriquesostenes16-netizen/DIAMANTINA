@@ -1,57 +1,93 @@
-![Invasão Zumbi na Chapada Diamantina](zumbi-rural-3.png)
+# Invasão Zumbi na Chapada — Diamantina
 
-## 🎮 Sobre o jogo
+Jogo 2D top-down feito na Unity 6 com sprites animados, física 2D e sistema de partículas. Uma infecção chegou à zona rural da Chapada Diamantina. A Capitã ou o Capitão Silva precisa atravessar os campos, enfrentar os zumbis, derrotar a horda final e entrar no helicóptero de evacuação, no abrigo das montanhas.
 
-*Invasão Zumbi na Chapada Diamantina* é um jogo 2D desenvolvido no **Unity**, no estilo *top-down*, ambientado na zona rural da Chapada Diamantina, Bahia.
+**Jogar:** [LINK DO ITCH.IO]
+**Código-fonte:** [LINK DO GITHUB]
+**Vídeo de demonstração:** [LINK DO YOUTUBE]
 
-Após uma misteriosa infecção transformar grande parte da população em zumbis, a **Capitã Silva**, uma ex-militar armada com um rifle, precisa atravessar áreas infestadas, enfrentar inimigos e alcançar um abrigo nas montanhas.
+## Objetivo
 
-## ⚙️ Mecânicas principais
+- Atravessar a zona rural, em geral da esquerda para a direita.
+- Chegar ao ponto de evacuação e eliminar **toda** a horda final.
+- Entrar no helicóptero. Só chegar ou só matar não encerra a partida.
+- Sobreviver: a partida termina em derrota se a vida chegar a zero ou se o tempo (7 minutos) acabar.
 
-- Movimentação do personagem e ataques com rifle.
-- Inimigos com diferentes níveis de dificuldade.
-- Coleta de munição e kits médicos.
-- Sistema de pontuação e condições de vitória e derrota.
-- Temporizador regressivo.
-- Tela inicial com seleção do personagem e instruções.
-- Tela final com pontuação e resultado da partida.
+## Como jogar
 
-**Objetivo:** atravessar o cenário da esquerda para a direita, sobreviver aos ataques e derrotar a horda final de zumbis para alcançar o refúgio.
+1. Abra o link do jogo no itch.io (ou execute o projeto na Unity).
+2. Na tela inicial, clique em **PLAY** e escolha entre **Capitã Silva** e **Capitão Silva**.
+3. Clique em **COMEÇAR**, acompanhe a cena de abertura e jogue.
+4. Para ver as regras, use o botão **INFORMAÇÕES** na tela inicial.
+5. Ao terminar, a tela final mostra vitória ou derrota e a pontuação. Use **R** ou o botão para jogar de novo.
 
-## 🛠️ Tecnologias
+### Controles
 
-- **Engine:** Unity 2022.3.27f1 ou 6000.3.0f1
-- **Linguagem:** C#
-- **Estilo:** 2D Top-Down
-- **Recursos:** Sprites, Prefabs, Física 2D, Animações e Partículas
+| Ação | Tecla |
+|---|---|
+| Mover (4 direções) | W A S D ou setas |
+| Mirar | Mouse |
+| Atirar | Botão esquerdo, Espaço ou J |
+| Corpo a corpo | Botão direito ou K (automático quando a munição acaba) |
+| Liga/desliga a linha do caminho | Q |
+| Menu: Play / Informações | Enter / I |
+| Menu: escolher personagem | 1 e 2 ou setas |
+| Voltar ou pular cena | Esc |
 
-## 📊 Critérios de avaliação
+## Elementos do jogo
 
-| Critério | Peso |
-|---|---:|
-| Programação e física dos elementos | 70% |
-| Organização visual da cena | 10% |
-| Game Design e jogabilidade | 20% |
-| **Total** | **100%** |
+| Elemento | Descrição |
+|---|---|
+| Capitã Silva e Capitão Silva | Sobreviventes jogáveis, com animações de parado, corrida, tiro, corpo a corpo e morte |
+| Andarilho | Zumbi lento que aparece em grupos (2 de vida) |
+| Turista Infectado | Zumbi ágil (2 de vida) |
+| Trabalhador Rural Infectado | Zumbi resistente (6 de vida) |
+| Horda final | 42 zumbis que despertam quando o jogador chega perto |
+| Munição e kit médico | Caem dos zumbis; se a munição acabar, cai um pacote perto do jogador |
+| Helicóptero | Ponto de evacuação, liberado só depois de eliminar a horda |
+| Barras de vida | Sobre o jogador e sobre os zumbis feridos, além do HUD |
+| Cutscenes | Abertura, aviso da horda, munição acabando, vitória e derrota |
+| Linha do caminho | Linha azul que guia o jogador até o destino |
 
-A ausência ou implementação parcial de cada requisito essencial poderá resultar em desconto de **1 ponto** na nota final.
+## Pontuação
 
-## 📦 Entrega
+| Ação | Pontos |
+|---|---|
+| Andarilho eliminado | 10 |
+| Turista Infectado eliminado | 20 |
+| Trabalhador Rural eliminado | 40 |
+| Suprimento coletado | 5 |
+| Vitória | +100 e +2 por segundo restante |
 
-A atividade poderá ser desenvolvida **individualmente ou em dupla**.
+## Regras resumidas
 
-**Prazo do Upload via Classroom:** 30/11/2026, até as 12h.
+- Vida inicial de 100 pontos. O contato dos zumbis machuca o jogador.
+- Munição inicial de 30 tiros (máximo de 60). Sem munição, o personagem luta corpo a corpo e nunca fica indefeso.
+- Derrota: vida em zero ou tempo esgotado.
+- Vitória: horda final eliminada e jogador dentro do helicóptero.
 
-Enviar pelo Google Classroom um arquivo de texto contendo:
+## Como foi feito
 
-1. Link do jogo no Unity Play.
-2. Link do repositório GitHub com o código-fonte.
-3. Link do vídeo de gameplay no YouTube.
+- **Engine:** Unity 6 (6000.3.0f1), projeto 2D com URP, a partir do pacote ZombieRural.
+- **Linguagem:** C#, com um script principal, `InvasaoZumbi.cs`, em um objeto `GameManager` na `MainScene`.
+- **Física 2D:** Rigidbody2D e colisores, com colisão nas paredes e objetos do mapa.
+- **Efeitos:** partículas de sangue, suprimentos e golpes, clarão do tiro e tremor de câmera.
+- **Interface:** menu, HUD, cutscenes e tela final desenhados por código.
+- **Publicação:** build WebGL no itch.io.
 
-## 📚 Referência
+## Estrutura do repositório
 
-[Zombie Rural — Vídeo de referência](https://www.youtube.com/watch?v=vqDu9_FdA0A&t=29s)
+```
+Assets/
+  Scenes/MainScene.unity   cena principal
+  Scripts/InvasaoZumbi.cs  script do jogo
+  Sprites/                 personagens, zumbis e cenário
+Packages/
+ProjectSettings/
+```
 
----
+## Créditos
 
-**Boa sorte e bom desenvolvimento!**
+Trabalho desenvolvido por Sostenes, do curso de Jogos Digitais da UNEB.
+
+Sprites, personagens e mapa: pacote ZombieRural, fornecido pelo professor para a prova prática.
