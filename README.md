@@ -2,8 +2,9 @@
 
 Jogo 2D top-down feito na Unity 6 com sprites animados, física 2D e sistema de partículas. Uma infecção chegou à zona rural da Chapada Diamantina. A Capitã ou o Capitão Silva precisa atravessar os campos, enfrentar os zumbis, derrotar a horda final e entrar no helicóptero de evacuação, no abrigo das montanhas.
 
-**Jogar:** https://play.unity.com/en/games/6f43f248-4784-42b5-b723-c9b164c9ee8c/invasao-zumbi-diamantina-prova
-**Vídeo de demonstração:** https://play.unity.com/en/games/6f43f248-4784-42b5-b723-c9b164c9ee8c/invasao-zumbi-diamantina-prova
+**Jogar:** (https://play.unity.com/en/games/6f43f248-4784-42b5-b723-c9b164c9ee8c/invasao-zumbi-diamantina-prova)
+
+**Vídeo de demonstração:** (https://youtu.be/k93B-ol2MAE)
 
 ## Objetivo
 
